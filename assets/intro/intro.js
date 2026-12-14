@@ -17,7 +17,7 @@
     cleanups.push(function () { if (w.parentNode) w.remove(); });
     return { c: c, b: b };
   }
-  var DOS = false;   // the DecisionOS page: the corridor line resolves onto its headline
+  var DOS = false;   // the Intrada OS page: the corridor line resolves onto its headline
   function handoffDos() {
     var h1 = document.getElementById('x-h1'), card = document.getElementById('xStack');
     if (h1 && h1.animate) {

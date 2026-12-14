@@ -23,13 +23,23 @@
   status = 200
 
 [[redirects]]
-  from = "/decisionos"
-  to   = "/decisionos.html"
+  from = "/intrada"
+  to   = "/intrada.html"
   status = 200
 
 [[redirects]]
+  from = "/intrada/"
+  to   = "/intrada"
+  status = 301
+
+[[redirects]]
+  from = "/decisionos"
+  to   = "/intrada"
+  status = 301
+
+[[redirects]]
   from = "/decisionos/"
-  to   = "/decisionos"
+  to   = "/intrada"
   status = 301
 
 [[redirects]]

@@ -28,9 +28,9 @@
     <priority>0.9</priority>
   </url>
 
-  <!-- DecisionOS (product preview) -->
+  <!-- Intrada OS (product preview) -->
   <url>
-    <loc>https://resonancehq.io/decisionos</loc>
+    <loc>https://resonancehq.io/intrada</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
