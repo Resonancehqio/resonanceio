@@ -3,7 +3,16 @@
 <head>
 <!-- Intro: decide before first paint. Plays once per session, never with a #hash, Reduce Motion, or inside a frame. ?intro=1 forces, ?intro=0 disables. -->
 <script>(function(){try{var q=location.search,h=document.documentElement;if(/[?&]intro=0/.test(q))return;var force=/[?&]intro=1/.test(q);if(!force){if(location.hash)return;if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(window.top!==window.self)return;if(sessionStorage.getItem('xIntro'+location.pathname))return;}sessionStorage.setItem('xIntro'+location.pathname,'1');h.classList.add('x-intro');var off=function(){if(!window.__xIntroOn)h.classList.remove('x-intro');};var s=document.createElement('script');s.src='/assets/intro/intro.js';s.async=true;s.onerror=off;document.head.appendChild(s);setTimeout(off,4500);}catch(e){}})();</script>
-<style>html.x-intro{overflow:hidden;}html.x-intro body::after{content:'';position:fixed;inset:0;z-index:9998;background:#09080F;}</style>
+<style>html.x-intro{overflow:hidden;}html.x-intro body::after{content:'';position:fixed;inset:0;z-index:9998;background:#09080F;}
+/* demo video under the hero */
+.x-vid{padding:8px 0 72px;}
+.x-vid-head{max-width:760px;margin:0 auto 22px;text-align:center;}
+.x-vid-head h2{font-size:clamp(26px,3vw,36px);line-height:1.15;margin:0 0 10px;letter-spacing:-.02em;}
+.x-vid-head p{margin:0;color:var(--text-2);font-size:16px;line-height:1.55;}
+.x-vid-frame{border-radius:16px;overflow:hidden;border:1px solid var(--border-hi,rgba(120,100,220,.38));background:#0b0a12;box-shadow:0 40px 80px -40px rgba(91,33,182,.55);}
+.x-vid-frame video{display:block;width:100%;height:auto;aspect-ratio:1440/900;background:#0b0a12;}
+.x-vid-note{margin:12px 0 0;text-align:center;font-size:13px;color:var(--text-3);}
+</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-D655YVSZ1V"></script>
 <script>
@@ -1189,6 +1198,22 @@ html.x-lock,html.x-lock body{overflow:hidden;}
         <figcaption class="xh-foot"><span><b>You keep your systems.</b> Intrada OS reads from them, then decides by your rules.</span><span>Illustrative</span></figcaption>
       </figure>
     </div>
+  </div>
+</section>
+
+<!-- ═══ DEMO VIDEO: the narrated Maple re-plan tour, recorded from the live demo (sample portfolio) ═══ -->
+<section class="x-vid" id="demo-video" aria-labelledby="x-vid-h">
+  <div class="x-wrap">
+    <div class="x-vid-head">
+      <h2 id="x-vid-h">Watch Intrada OS in action</h2>
+      <p>See how Intrada works as the operational layer over your systems of record.</p>
+    </div>
+    <div class="x-vid-frame">
+      <video id="xVid" controls playsinline preload="metadata" poster="/media/maple-tour-poster.jpg" aria-label="Narrated demo: Intrada OS re-plans the Maple Terrace relocation after a 21-day construction slip">
+        <source src="/media/maple-tour.mp4" type="video/mp4">
+      </video>
+    </div>
+    <p class="x-vid-note"><span id="xVidLen">8 min, narrated</span> · sample portfolio, synthetic data</p>
   </div>
 </section>
 
